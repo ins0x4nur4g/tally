@@ -1,0 +1,92 @@
+{
+  "contract": "CBG3MR4LLQDCP7APWO6N43VY7FP4XQ7K4NFC7H5MYDDC7TR2IYVDNXYE",
+  "token": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "cap": "10000000",
+  "price_per_unit": "100000",
+  "steps": [
+    {
+      "step": "open",
+      "hash": "e0f9aa6873c655eb9a18fda7764342d13f60fcb77522021fd3837768d4561ebb",
+      "ledger": 6442417,
+      "url": "https://stellar.expert/explorer/testnet/tx/e0f9aa6873c655eb9a18fda7764342d13f60fcb77522021fd3837768d4561ebb"
+    },
+    {
+      "step": "settle",
+      "hash": "ba56501ab44d876fea000afac356049ff38657d74e5d8251b5b5bd5c03f9980c",
+      "ledger": 6442418,
+      "cumulative": "500000",
+      "url": "https://stellar.expert/explorer/testnet/tx/ba56501ab44d876fea000afac356049ff38657d74e5d8251b5b5bd5c03f9980c"
+    },
+    {
+      "step": "settle",
+      "hash": "f1d2b8e9da438d01b12a1b804dff8c74678d70f83b76b02528e5233d67319c02",
+      "ledger": 6442419,
+      "cumulative": "1000000",
+      "url": "https://stellar.expert/explorer/testnet/tx/f1d2b8e9da438d01b12a1b804dff8c74678d70f83b76b02528e5233d67319c02"
+    },
+    {
+      "step": "settle_final",
+      "hash": "4b0ff0c3605fe6133f7b0f72372808407dc46a432d0836751d8e6f9b230ecf5b",
+      "ledger": 6442420,
+      "cumulative": "1200000",
+      "url": "https://stellar.expert/explorer/testnet/tx/4b0ff0c3605fe6133f7b0f72372808407dc46a432d0836751d8e6f9b230ecf5b"
+    },
+    {
+      "step": "close",
+      "hash": "e8cd5c7b31a6f9780559e0cdd5aaeb087074c9170722e9d9da80fbb2fb049768",
+      "ledger": 6442421,
+      "refunded": "8800000",
+      "url": "https://stellar.expert/explorer/testnet/tx/e8cd5c7b31a6f9780559e0cdd5aaeb087074c9170722e9d9da80fbb2fb049768"
+    }
+  ],
+  "channel": 2,
+  "receipt_layout_match": true,
+  "unpaid_probe": {
+    "status": 402,
+    "body": {
+      "error": "payment_required",
+      "scheme": "tally-receipt-v1",
+      "contract": "CBG3MR4LLQDCP7APWO6N43VY7FP4XQ7K4NFC7H5MYDDC7TR2IYVDNXYE",
+      "channel": 2,
+      "token": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "price_per_unit": "100000",
+      "units": "1",
+      "cumulative": "100000",
+      "seq": 1
+    }
+  },
+  "served": 12,
+  "cumulative": "1200000",
+  "settled": "1000000",
+  "cap_enforced": true,
+  "over_cap": {
+    "attempted": "10000001",
+    "hash": null,
+    "rejected_at": "simulation",
+    "error": "HostError: Error(Contract, #5)"
+  },
+  "channel_after_close": "removed",
+  "payer": "GB5BSSHYBI23SHPIJROFC6HYMORF74JZWFXBKOZJAEV5EM4PUS7W5MEM",
+  "provider": "GA57TNO7BOI6EQRM7L7UKIFPEC67QXZYUP24RW3ZW3Y6D6QUTS4C5ZTU",
+  "settlements": [
+    {
+      "hash": "ba56501ab44d876fea000afac356049ff38657d74e5d8251b5b5bd5c03f9980c",
+      "ledger": 6442418,
+      "cumulative": "500000",
+      "seq": 5
+    },
+    {
+      "hash": "f1d2b8e9da438d01b12a1b804dff8c74678d70f83b76b02528e5233d67319c02",
+      "ledger": 6442419,
+      "cumulative": "1000000",
+      "seq": 10
+    },
+    {
+      "hash": "4b0ff0c3605fe6133f7b0f72372808407dc46a432d0836751d8e6f9b230ecf5b",
+      "ledger": 6442420,
+      "cumulative": "1200000",
+      "seq": 12
+    }
+  ],
+  "explorer": "https://stellar.expert/explorer/testnet/contract/CBG3MR4LLQDCP7APWO6N43VY7FP4XQ7K4NFC7H5MYDDC7TR2IYVDNXYE"
+}
